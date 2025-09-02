@@ -21,6 +21,30 @@ function dividir(num1, num2) {
   return num1 / num2;
 }
 
+// Función para calcular el factorial de un número
+function factorial(n) {
+  if (n < 0) {
+    return "Error: No se puede calcular factorial de números negativos";
+  }
+  if (n === 0 || n === 1) {
+    return 1;
+  }
+  return n * factorial(n - 1);
+}
+
+// Función para calcular la potencia de un número
+function exponente(base, exponente) {
+  return Math.pow(base, exponente);
+}
+
+// Función para calcular la raíz cuadrada de un número
+function raizCuadrada(num) {
+  if (num < 0) {
+    return "Error: No se puede calcular la raíz cuadrada de números negativos";
+  }
+  return Math.sqrt(num);
+}
+
 // Función principal del programa
 function calculadora() {
   var opcion = prompt(
