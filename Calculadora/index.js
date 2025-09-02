@@ -8,6 +8,11 @@ function restar(num1, num2) {
   return num1 - num2;
 }
 
+// Función para multiplicar dos números
+function multiplicar(num1, num2) {
+  return num1 * num2;
+}
+
 // Función principal del programa
 function calculadora() {
   var opcion = prompt(
